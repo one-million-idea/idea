@@ -1,40 +1,46 @@
 <!DOCTYPE html>
-<html lang="az"><head><meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ONE MILLIONS IDEA - Türkiyə</title>
+<html lang="az">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Komanda | ONE MILLION IDEA GROUP</title>
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Arial;background:#0f172a;color:#fff}
-header{background:linear-gradient(135deg,#f59e0b,#ef4444);padding:22px 14px;text-align:center}
-header h1{margin:0;font-size:28px;letter-spacing:1px}
-header p{margin:6px 0 0;opacity:.95}
-.search{padding:12px}input{width:100%;padding:14px;border-radius:12px;border:0;font-size:16px}
-.cats{display:flex;gap:8px;overflow-x:auto;padding:0 12px 6px}
-.cats button{white-space:nowrap;padding:9px 15px;border-radius:20px;border:1px solid #334155;background:#1e293b;color:#fff}
-.cats button.on{background:#f59e0b;color:#000;font-weight:900}
-.grid{padding:12px;display:grid;gap:12px}
-.card{background:#1e293b;border-radius:16px;padding:14px;border:1px solid #334155}
-.badge{display:inline-block;background:#22c55e;color:#000;font-size:12px;font-weight:900;padding:4px 9px;border-radius:20px}
-.card h3{margin:8px 0 4px;font-size:19px}
-.card p{margin:4px 0;color:#cbd5e1;font-size:14px;line-height:1.5}
-.btns{display:flex;gap:8px;margin-top:11px}
-.btns a{flex:1;text-align:center;text-decoration:none;padding:11px;border-radius:10px;font-weight:900;font-size:14px}
-.call{background:#22c55e;color:#000}.wa{background:#25D366;color:#000}.ig{background:#e1306c;color:#fff}
-.add{margin:12px;background:#facc15;color:#000;text-align:center;padding:14px;border-radius:12px;font-weight:900}
-footer{text-align:center;padding:16px;color:#94a3b8;font-size:13px}
-</style></head>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#0f0f0f;color:#fff}
+header{padding:50px 20px 10px;text-align:center}
+header h1{margin:0;font-size:34px;color:#ffd700;letter-spacing:1px}
+header p{color:#bbb;margin-top:10px;font-size:17px}
+.team{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;max-width:900px;margin:auto;padding:35px 20px 55px}
+.card{text-align:center;background:linear-gradient(145deg,#1c1c1c,#2a2200);border:1px solid #ffd700;border-radius:24px;padding:32px 20px;box-shadow:0 12px 35px rgba(255,215,0,.15);transition:.3s}
+.card:hover{transform:translateY(-6px)}
+.card img{width:150px;height:150px;border-radius:50%;object-fit:cover;border:3px solid #ffd700;background:#333}
+.card h3{margin:20px 0 8px;font-size:23px}
+.card p{margin:0;color:#d8c97a;line-height:1.5;font-size:15px}
+footer{text-align:center;color:#888;padding:20px;font-size:14px}
+</style>
+</head>
 <body>
-<header><h1>💡 ONE MILLIONS IDEA</h1><p>Türkiyəyə getmək üçün rəsmi şirkətlər - Müraciət et</p><p>🇹🇷 İş • Təhsil • Turizm • Müalicə</p></header>
-<div class="search"><input id="axtar" placeholder="🔍 Şirkət axtar... Məs: iş, təhsil, İstanbul" oninput="filter()"></div>
-<div class="cats" id="cats">
-<button class="on" onclick="cat('hamisi',this)">Hamısı</button>
-<button onclick="cat('is',this)">💼 İş</button>
-<button onclick="cat('tehsil',this)">🎓 Təhsil</button>
-<button onclick="cat('turizm',this)">✈️ Turizm</button>
-<button onclick="cat('mualice',this)">🏥 Müalicə</button>
-</div>
-<div class="grid" id="grid"></div>
-<div class="add">➕ Şirkət əlavə etmək üçün bizə yaz: WhatsApp</div>
-<footer>© 2026 ONE MILLIONS IDEA • Bütün şirkətlər yoxlanılaraq əlavə olunur</footer>
-<script>
-var data=[
-{n:'Demo İş Şirkəti - İstanbul',c:'is',d:'Türkiyədə fabrik və otel işləri. Viza + bilet + yaş
+
+<header>
+  <h1>ONE MILLION IDEA GROUP</h1>
+  <p>Komanda Üzvləri</p>
+</header>
+
+<main class="team">
+  <div class="card">
+    <img src="kanan.jpg" alt="Kanan Abushov">
+    <h3>Kanan Abushov</h3>
+    <p>İnzibati İşlər və Sənədləşmə üzrə Rəhbər</p>
+  </div>
+
+  <div class="card">
+    <img src="cavid.jpg" alt="Cavid Mammadov">
+    <h3>Cavid Mammadov</h3>
+    <p>Danışıqlar və Tərəfdaşlıq üzrə Rəhbər</p>
+  </div>
+</main>
+
+<footer>© ONE MILLION IDEA GROUP</footer>
+
+</body>
+</html>
