@@ -3,44 +3,92 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Komanda | ONE MILLION IDEA GROUP</title>
+<title>ONE MILLION IDEA GROUP</title>
 <style>
-*{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#0f0f0f;color:#fff}
-header{padding:50px 20px 10px;text-align:center}
-header h1{margin:0;font-size:34px;color:#ffd700;letter-spacing:1px}
-header p{color:#bbb;margin-top:10px;font-size:17px}
-.team{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;max-width:900px;margin:auto;padding:35px 20px 55px}
-.card{text-align:center;background:linear-gradient(145deg,#1c1c1c,#2a2200);border:1px solid #ffd700;border-radius:24px;padding:32px 20px;box-shadow:0 12px 35px rgba(255,215,0,.15);transition:.3s}
-.card:hover{transform:translateY(-6px)}
-.card img{width:150px;height:150px;border-radius:50%;object-fit:cover;border:3px solid #ffd700;background:#333}
-.card h3{margin:20px 0 8px;font-size:23px}
-.card p{margin:0;color:#d8c97a;line-height:1.5;font-size:15px}
-footer{text-align:center;color:#888;padding:20px;font-size:14px}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:#0d0d0d;color:#fff}
+a{color:#ffd700;text-decoration:none}
+nav{position:sticky;top:0;background:#000;padding:15px;text-align:center;border-bottom:1px solid #ffd700;z-index:9}
+nav a{margin:0 8px;font-size:14px}
+header{text-align:center;padding:70px 20px;background:radial-gradient(circle,#332a00,#0d0d0d)}
+header h1{color:#ffd700;font-size:42px;margin:0}
+header p{color:#ddd;font-size:18px;line-height:1.6}
+.btn{display:inline-block;background:#ffd700;color:#000;padding:13px 24px;border-radius:30px;font-weight:bold;margin:8px}
+section{max-width:1000px;margin:auto;padding:55px 20px}
+h2{color:#ffd700;text-align:center;font-size:32px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+.card{background:#191919;border:1px solid #665500;border-radius:22px;padding:28px;text-align:center;line-height:1.6}
+.card img{width:150px;height:150px;border-radius:50%;object-fit:cover;border:3px solid #ffd700;background:#fff}
+.card p{color:#ccc}
+li{margin:12px 0;line-height:1.6;color:#ddd}
+footer{text-align:center;padding:35px;color:#999;border-top:1px solid #333}
 </style>
 </head>
 <body>
+<nav>
+<a href="#haqqimizda">Haqqımızda</a><a href="#yaradicilar">Yaradıcılar</a><a href="#xidmetler">Xidmətlər</a><a href="#whitepaper">Whitepaper</a><a href="#qanunlar">Qanunlar</a><a href="#elaqe">Əlaqə</a>
+</nav>
 
 <header>
-  <h1>ONE MILLION IDEA GROUP</h1>
-  <p>Komanda Üzvləri</p>
+<h1>ONE MILLION IDEA GROUP</h1>
+<p>İdeyanı işə, insanı doğru komandaya çeviririk.<br>İşə düzəltmə, tərəfdaşlıq və biznes inkişafı üzrə peşəkar dəstək.</p>
+<a class="btn" href="#elaqe">Bizimlə əlaqə</a>
+<a class="btn" href="https://instagram.com/primeway_club" target="_blank">Instagram</a>
 </header>
 
-<main class="team">
-  <div class="card">
-    <img src="kanan.jpg" alt="Kanan Abushov">
-    <h3>Kanan Abushov</h3>
-    <p>İnzibati İşlər və Sənədləşmə üzrə Rəhbər</p>
-  </div>
+<section id="haqqimizda">
+<h2>Haqqımızda</h2>
+<p style="text-align:center;line-height:1.8;color:#ddd">ONE MILLION IDEA GROUP insanların bacarığını, şirkətlərin ehtiyacını və yeni biznes ideyalarını bir nöqtədə birləşdirir. Məqsədimiz şəffaf, etibarlı və uzunmüddətli əməkdaşlıq qurmaqdır.</p>
+</section>
 
-  <div class="card">
-    <img src="cavid.jpg" alt="Cavid Mammadov">
-    <h3>Cavid Mammadov</h3>
-    <p>Danışıqlar və Tərəfdaşlıq üzrə Rəhbər</p>
-  </div>
-</main>
+<section id="yaradicilar">
+<h2>Yaradıcılar</h2>
+<div class="grid">
+<div class="card"><img src="IMG-20261226-WA0101.webp" alt="Kanan Abushov"><h3>Kanan Abushov</h3><p><b>Yaradıcı</b><br>İnzibati İşlər və Sənədləşmə üzrə Rəhbər</p></div>
+<div class="card"><img src="IMG-20261230-WA0005.webp" alt="Cavid Mammadov"><h3>Cavid Mammadov</h3><p><b>Yaradıcı</b><br>Danışıqlar və Tərəfdaşlıq üzrə Rəhbər</p></div>
+</div>
+</section>
 
-<footer>© ONE MILLION IDEA GROUP</footer>
+<section id="xidmetler">
+<h2>Xidmətlərimiz</h2>
+<div class="grid">
+<div class="card"><h3>İşə Düzəltmə</h3><p>İşə düzəltmə üzrə mütəxəssis dəstəyi, vakansiyaya uyğun namizəd seçimi və müsahibəyə hazırlıq.</p></div>
+<div class="card"><h3>Komanda Qurulması</h3><p>Şirkətlər üçün etibarlı və bacarıqlı komanda üzvlərinin tapılması.</p></div>
+<div class="card"><h3>Tərəfdaşlıq</h3><p>Biznes tərəfdaşları arasında danışıqlar, razılaşma və əməkdaşlıq dəstəyi.</p></div>
+<div class="card"><h3>Sənədləşmə</h3><p>İnzibati işlər, müraciətlər və sənədlərin düzgün hazırlanmasına kömək.</p></div>
+</div>
+</section>
 
+<section id="whitepaper">
+<h2>Whitepaper</h2>
+<div class="card" style="text-align:left">
+<h3>1. Missiyamız</h3><p>Hər insanın ideyasına və bacarığına dəyər qazandırmaq.</p>
+<h3>2. Problem</h3><p>İnsanlar iş tapmaqda, şirkətlər isə doğru işçini tapmaqda çətinlik çəkir.</p>
+<h3>3. Həllimiz</h3><p>Namizəd, işəgötürən və tərəfdaşı şəffaf qaydalarla birləşdirən sistem qururuq.</p>
+<h3>4. Gələcək Plan</h3><p>Onlayn vakansiyalar, namizəd bazası, tərəfdaş şəbəkəsi və rəqəmsal xidmətlərin genişləndirilməsi.</p>
+</div>
+</section>
+
+<section id="qanunlar">
+<h2>Qanunlar və Qaydalar</h2>
+<ul>
+<li>Hər müraciət dürüst və doğru məlumatla edilməlidir.</li>
+<li>Şəxsi məlumatlar icazəsiz üçüncü şəxslərlə paylaşılmır.</li>
+<li>İşə qəbul qərarını yalnız işəgötürən verir, nəticəyə zəmanət verilmir.</li>
+<li>Tərəflər arasında hörmətli və peşəkar ünsiyyət məcburidir.</li>
+<li>Saxta sənəd və yalan məlumat əməkdaşlığın dayandırılmasına səbəb olur.</li>
+<li>Qaydalar Azərbaycan Respublikasının qanunvericiliyinə uyğun tətbiq olunur.</li>
+</ul>
+</section>
+
+<section id="elaqe">
+<h2>Əlaqə</h2>
+<div class="card">
+<p>Instagram: <a href="https://instagram.com/primeway_club" target="_blank">@primeway_club</a></p>
+<p>Instagram: <a href="https://instagram.com/kenan_x_333" target="_blank">@kenan_x_333</a></p>
+<p>Əməkdaşlıq və iş müraciəti üçün Instagramdan yazın.</p>
+</div>
+</section>
+
+<footer>© 2026 ONE MILLION IDEA GROUP. Bütün hüquqlar qorunur.</footer>
 </body>
 </html>
